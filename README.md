@@ -48,6 +48,7 @@
 ##  Papers
 
 ### Surveys
+- \[[EMNLP 2025](https://aclanthology.org/2025.emnlp-main.1249/)\] Large Language Models Meet Knowledge Graphs for Question Answering: Synthesis and Opportunities. `2025.11` \[[Repo](https://github.com/machuangtao/LLM-KG4QA)\]
 - \[[JoWS](https://www.sciencedirect.com/science/article/pii/S1570826824000301)\] Knowledge Graphs, Large Language Models, and Hallucinations: An NLP Perspective `2024.12`
 - \[[arxiv](https://arxiv.org/abs/2402.05391)\] Knowledge Graphs Meet Multi-Modal Learning: A Comprehensive Survey. `2024.02`
 - \[[arxiv](https://arxiv.org/abs/2311.07914)\] Can Knowledge Graphs Reduce Hallucinations in LLMs? : A Survey. `2023.11`
@@ -64,8 +65,24 @@
 
 ### Method
 - \[[Preprints](https://www.preprints.org/manuscript/202602.1970)\] KG4ESG: The ESG Knowledge Graph Atlas. `2026.02`
+- \[[HCII 2026](https://link.springer.com/chapter/10.1007/978-3-032-30849-8_31)\] An Expert-In-The-Loop Design Utilising Knowledge Graphs to Prompt LLMs in Professional Writing. `2026.07`
+- \[[ISCC 2026](https://arxiv.org/abs/2611.09414)\] Typed-Centrality Grounding for Agentic GraphRAG: A Symbolic Approach for Reasoning. `2026.11`
+- \[[EMNLP 2026](https://aclanthology.org/2026.emnlp-main.890/)\] KG-RLVR: Reinforcing LLM Reasoning with Knowledge Graph-Derived Process Rewards. `2026.10`
+- \[[EMNLP 2026](https://aclanthology.org/2026.emnlp-main.2312/)\] Guiding Graph: Explicit Query-Structure Guidance for Knowledge Graph Question Answering. `2026.10`
+- \[[ACL 2026](https://aclanthology.org/2026.acl-long.942/)\] AutoSchemaKG: Autonomous Knowledge Graph Construction through Dynamic Schema Induction from Web-Scale Corpora. `2026.07` \[[Repo](https://github.com/HKUST-KnowComp/AutoSchemaKG)\]
+- \[[ACL 2026](https://aclanthology.org/2026.acl-long.1070/)\] AutoGraph-R1: End-to-End Reinforcement Learning for Knowledge Graph Construction. `2026.07` \[[Repo](https://github.com/HKUST-KnowComp/AutoGraph-R1)\]
+- \[[ACL 2026](https://aclanthology.org/2026.acl-long.1361/)\] Temporal Evidence Chain for Temporal Knowledge Graph Question Answering with Large Language Models. `2026.07` \[[Repo](https://github.com/SimonsLiu/TECQA)\]
+- \[[ICML 2026](https://proceedings.mlr.press/v306/sun26h.html)\] KBQA-R1: Reinforcing Large Language Models for Knowledge Base Question Answering. `2026.07` \[[Repo](https://github.com/sunxin000/KBQA-R1)\]
+- \[[ACL 2026 findings](https://aclanthology.org/2026.findings-acl.1423/)\] MAKI: Multi-layer Aligned Knowledge Injection for Structure-aware Knowledge Graph Completion with Large Language Models. `2026.07`
+- \[[EACL 2026](https://aclanthology.org/2026.eacl-long.26/)\] Leveraging LLM-GNN Integration for Open-World Question Answering over Knowledge Graphs. `2026.03`
+- \[[EMNLP 2025](https://aclanthology.org/2025.emnlp-main.1417/)\] BYOKG-RAG: Multi-Strategy Graph Retrieval for Knowledge Graph Question Answering. `2025.11` \[[Repo](https://github.com/awslabs/graphrag-toolkit)\]
+- \[[EMNLP 2025](https://aclanthology.org/2025.emnlp-main.1793/)\] D-RAG: Differentiable Retrieval-Augmented Generation for Knowledge Graph Question Answering. `2025.11` \[[Repo](https://github.com/ggzgs/D-RAG)\]
+- \[[EMNLP 2025 findings](https://aclanthology.org/2025.findings-emnlp.892/)\] DrKGC: Dynamic Subgraph Retrieval-Augmented LLMs for Knowledge Graph Completion across General and Biomedical Domains. `2025.11`
+- \[[ACL 2025](https://aclanthology.org/2025.acl-long.907/)\] Tree-KG: An Expandable Knowledge Graph Construction Framework for Knowledge-intensive Domains. `2025.07` \[[Repo](https://github.com/shuvo-iitkgp/tree-kg)\]
+- \[[ICML 2025](https://proceedings.mlr.press/v267/he25o.html)\] GIVE: Structured Reasoning of Large Language Models with Knowledge Graph Inspired Veracity Extrapolation. `2025.07` \[[Repo](https://github.com/Jason-Tree/GIVE)\]
 - \[[arxiv](https://arxiv.org/abs/2502.10453)\] Linking Cryptoasset Attribution Tags to Knowledge Graph Entities: An LLM-based Approach. `2025.2`
 - \[[arxiv](https://arxiv.org/abs/2502.05478)\] OntoTune: Ontology-Driven Self-training for Aligning Large Language Models. `2025.2`
+- \[[arxiv](https://arxiv.org/abs/2603.00669)\] SSKG Hub: An Expert-Guided Platform for LLM-Empowered Sustainability Standards Knowledge Graphs. `2026.02`
 - \[[EMNLP 2024 findings](https://aclanthology.org/2024.findings-emnlp.524/)\] Question-guided Knowledge Graph Re-scoring and Injection for Knowledge Graph Question Answering. `2024.11`
 - \[[EMNLP 2024 findings](https://arxiv.org/abs/2407.11417)\] SPINACH: SPARQL-Based Information Navigation for Challenging Real-World Questions. `2024.11`
 - \[[arxiv](https://arxiv.org/pdf/2410.18415)\] Decoding on Graphs: Faithful and Sound Reasoning on Knowledge Graphs through Generation of Well-Formed Chains. `2024.10`
@@ -311,6 +328,9 @@
 - \[[arxiv](https://arxiv.org/abs/2304.02711)\] Structured prompt interrogation and recursive extraction of semantics (SPIRES): A method for populating knowledge bases using zero-shot learning. `2023.04` \[[Repo](https://github.com/monarch-initiative/ontogpt)\]
 
 ### Resources and Benchmarking
+- \[[EACL 2026 findings](https://aclanthology.org/2026.findings-eacl.206/)\] KGHaluBench: A Knowledge Graph-Based Hallucination Benchmark for Evaluating the Breadth and Depth of LLM Knowledge. `2026.03`
+- \[[ACL 2025](https://aclanthology.org/2025.acl-long.438/)\] CypherBench: Towards Precise Retrieval over Full-scale Modern Knowledge Graphs in the LLM Era. `2025.07` \[[Repo](https://github.com/megagonlabs/cypherbench)\]
+- \[[ACL 2025](https://aclanthology.org/2025.acl-long.622/)\] Can Knowledge Graphs Make Large Language Models More Trustworthy? An Empirical Study Over Open-ended Question Answering. `2025.07` \[[Repo](https://github.com/Y-Sui/OKGQA)\]
 - \[[arxiv](https://arxiv.org/abs/2505.14101)\] MultiHal: Multilingual Dataset for Knowledge-Graph Grounded Evaluation of LLM Hallucinations `2025.05` \[[Repo](https://github.com/ernlavr/multihal)\]
 - \[[arxiv](https://arxiv.org/abs/2404.13207)\] STaRK: Benchmarking LLM Retrieval on Textual and Relational Knowledge Bases. `2024.04` \[[Repo](https://github.com/snap-stanford/stark)\]
 - \[[arxiv](https://arxiv.org/abs/2402.06341)\] RareBench: Can LLMs Serve as Rare Diseases Specialists?. `2024.02`
