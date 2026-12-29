@@ -64,6 +64,7 @@
 
 
 ### Method
+- \[[Preprints](https://www.preprints.org/manuscript/202602.1970)\] KG4ESG: The ESG Knowledge Graph Atlas. `2026.02`
 - \[[HCII 2026](https://link.springer.com/chapter/10.1007/978-3-032-30849-8_31)\] An Expert-In-The-Loop Design Utilising Knowledge Graphs to Prompt LLMs in Professional Writing. `2026.07`
 - \[[ISCC 2026](https://arxiv.org/abs/2611.09414)\] Typed-Centrality Grounding for Agentic GraphRAG: A Symbolic Approach for Reasoning. `2026.11`
 - \[[EMNLP 2026](https://aclanthology.org/2026.emnlp-main.890/)\] KG-RLVR: Reinforcing LLM Reasoning with Knowledge Graph-Derived Process Rewards. `2026.10`
