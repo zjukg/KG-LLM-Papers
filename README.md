@@ -64,6 +64,7 @@
 
 
 ### Method
+- \[[ISCC 2026](https://arxiv.org/abs/2611.09414)\] Typed-Centrality Grounding for Agentic GraphRAG: A Symbolic Approach for Reasoning. `2026.11`
 - \[[EMNLP 2026](https://aclanthology.org/2026.emnlp-main.890/)\] KG-RLVR: Reinforcing LLM Reasoning with Knowledge Graph-Derived Process Rewards. `2026.10`
 - \[[EMNLP 2026](https://aclanthology.org/2026.emnlp-main.2312/)\] Guiding Graph: Explicit Query-Structure Guidance for Knowledge Graph Question Answering. `2026.10`
 - \[[ACL 2026](https://aclanthology.org/2026.acl-long.942/)\] AutoSchemaKG: Autonomous Knowledge Graph Construction through Dynamic Schema Induction from Web-Scale Corpora. `2026.07` \[[Repo](https://github.com/HKUST-KnowComp/AutoSchemaKG)\]
